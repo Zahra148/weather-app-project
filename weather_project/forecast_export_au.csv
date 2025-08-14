@@ -1,0 +1,6 @@
+Location,dt_txt,temp,feels_like,temp_min,temp_max,pressure,humidity,weather_main,weather_description,wind_speed,wind_deg
+"Pampoolah, AU",2025-08-14 05:26:42 AM,10.31°C,9.75°C,10.31°C,10.31°C,1024,90,Clouds,scattered clouds,2.79,265
+"Pampoolah, AU",2025-08-14 05:26:42 AM,10.72°C,10.25°C,10.72°C,10.72°C,1017,92,Clouds,scattered clouds,2.2,331
+"Pampoolah, AU",2025-08-14 05:26:42 AM,10.72°C,9.68°C,10.72°C,10.72°C,1017,70,Clouds,broken clouds,5.22,249
+"Pampoolah, AU",2025-08-14 05:26:42 AM,8.04°C,5.97°C,8.04°C,8.04°C,1018,69,Clear,clear sky,3.3,299
+"Pampoolah, AU",2025-08-14 05:26:42 AM,6.77°C,4.58°C,6.77°C,6.77°C,1019,73,Clouds,few clouds,3.08,282

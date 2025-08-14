@@ -1,0 +1,10 @@
+python-dotenv
+pytz
+requests
+tabulate
+timezonefinder
+unicodedata
+csv
+argparse
+tkinter #GUI of your choice
+datetime

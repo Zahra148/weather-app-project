@@ -1,0 +1,6 @@
+Location,dt_txt,temp,feels_like,temp_min,temp_max,pressure,humidity,weather_main,weather_description,wind_speed,wind_deg
+"Poland, US",2025-08-13 07:44:02 PM UTC,20.36°C,20.93°C,20.36°C,20.36°C,1015,95,Clouds,scattered clouds,1.76,346
+"Poland, US",2025-08-13 07:44:02 PM UTC,18.55°C,18.26°C,18.55°C,18.55°C,1020,69,Clear,clear sky,1.45,41
+"Poland, US",2025-08-13 07:44:02 PM UTC,20.7°C,20.76°C,20.7°C,20.7°C,1020,74,Clear,clear sky,0.95,128
+"Poland, US",2025-08-13 07:44:02 PM UTC,22.03°C,22.12°C,22.03°C,22.03°C,1018,70,Clear,clear sky,0.92,185
+"Poland, US",2025-08-13 07:44:02 PM UTC,22.87°C,23.59°C,22.87°C,22.87°C,1017,91,Clouds,overcast clouds,1.15,267

@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Database & data files
+*.db
+.sqlite3/
+*.csv
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Executables
+*.exe

@@ -1,0 +1,6 @@
+Location,dt_txt,temp,feels_like,temp_min,temp_max,pressure,humidity,weather_main,weather_description,wind_speed,wind_deg
+"New York, US",2025-08-13 12:00:00,25.92°C,26.5°C,25.92°C,25.92°C,1013,74,Clear,clear sky,2.22,226
+"New York, US",2025-08-14 12:00:00,24.78°C,25.19°C,24.78°C,24.78°C,1011,72,Rain,light rain,1.6,28
+"New York, US",2025-08-15 12:00:00,25.47°C,25.56°C,25.47°C,25.47°C,1017,57,Clear,clear sky,5.09,38
+"New York, US",2025-08-16 12:00:00,23.91°C,24.31°C,23.91°C,23.91°C,1020,75,Clouds,overcast clouds,2.22,148
+"New York, US",2025-08-17 12:00:00,24.13°C,24.4°C,24.13°C,24.13°C,1018,69,Clouds,broken clouds,3.28,232

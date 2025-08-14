@@ -1,0 +1,6 @@
+Location,dt_txt,temp,feels_like,temp_min,temp_max,pressure,humidity,weather_main,weather_description,wind_speed,wind_deg
+"Australia, AU",2025-08-12 12:00:00,18.55°C,17.45°C,16.98°C,18.55°C,1023,38,Clear,clear sky,4.95,140
+"Australia, AU",2025-08-13 12:00:00,16.05°C,14.78°C,16.05°C,16.05°C,1026,41,Clear,clear sky,4.7,122
+"Australia, AU",2025-08-14 12:00:00,16.39°C,15°C,16.39°C,16.39°C,1022,35,Clear,clear sky,3.3,58
+"Australia, AU",2025-08-15 12:00:00,15.63°C,14.63°C,15.63°C,15.63°C,1023,53,Clear,clear sky,5.29,164
+"Australia, AU",2025-08-16 12:00:00,11.44°C,9.71°C,11.44°C,11.44°C,1027,41,Clear,clear sky,4.45,143
